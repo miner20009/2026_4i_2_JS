@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Test CSS</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        p {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Test kaskadowości i specyficzności CSS</h1>
+
+<p>1. Zwykły akapit (walka stylu zewnętrznego z wewnętrznym).</p>
+
+<p style="color: orange;">2. Akapit ze stylem lokalnym (inline).</p>
+
+<p class="wyrozniony">3. Akapit z klasą (wyższa specyficzność niż tag).</p>
+
+<p id="super-wazny" class="wyrozniony">4. Akapit z klasą oraz identyfikatorem ID.</p>
+
+<p id="super-wazny" style="color: orange;" class="wyrozniony tekst-important">5. Akapit testujący dyrektywę !important.</p>
+
+</body>
+</html>

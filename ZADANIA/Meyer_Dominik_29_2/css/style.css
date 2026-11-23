@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* 1. Selektor tagu (waga: 1) */
+p {
+    color: blue;
+}
+
+/* 2. Selektor klasy (waga: 10) - wygrywa ze znacznikiem <p> w <style> */
+.wyrozniony {
+    color: purple;
+    font-weight: bold;
+}
+
+/* 3. Selektor ID (waga: 100) - wygrywa z klasą .wyrozniony */
+#super-wazny {
+    color: teal;
+}
+
+/* 4. Reguła z !important - przebija nawet styl lokalny inline */
+.tekst-important {
+    color: crimson !important;
+}
