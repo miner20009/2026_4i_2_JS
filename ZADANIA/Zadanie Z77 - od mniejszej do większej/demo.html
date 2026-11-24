@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie Z77</title>
+</head>
+<body>
+<script>
+    let a = parseInt(prompt('Podaj liczbę całkowitą A:'))
+    let b = parseInt(prompt('Podaj liczbę całkowitą B:'))
+
+    if (a < b) {
+        for (let i = a; i <= b; i++) {
+            document.write(i)
+            if (i < b) {
+                document.write(';')
+            }
+        }
+    } else {
+        for (let i = b; i <= a; i++) {
+            document.write(i)
+            if (i < a) {
+                document.write(';')
+            }
+        }
+    }
+</script>
+</body>
+</html>

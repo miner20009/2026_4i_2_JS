@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+let a = parseInt(prompt('Podaj liczbę całkowitą A:'))
+
+if (a % 2 != 0) {
+    document.write('Liczba nieparzysta')
+} else {
+    let i = 0
+    while (i < a) {
+        for (let j = 0; j < a; j++) {
+            if ((i < a / 2 && j < a / 2) || (i >= a / 2 && j >= a / 2)) {
+                document.write('1 ')
+            } else {
+                document.write('0 ')
+            }
+        }
+        document.write('<br>')
+        i++
+    }
+}
+
+
+
+
+</script>
+</body>
+</html>

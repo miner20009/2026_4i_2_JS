@@ -1,0 +1,41 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+main {
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    display: block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.wynik {
+    border: 1px solid black;
+    min-height: 50px;
+}
