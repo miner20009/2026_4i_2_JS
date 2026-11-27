@@ -1,0 +1,68 @@
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+/* 1. Jednostka statyczna px */
+.kontener-px {
+    width: 300px;
+    background-color: #e2e8f0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #64748b;
+}
+
+/* 2. Jednostka względna rem */
+.kontener-rem {
+    width: 20rem;        /* 20 * 16px = 320px */
+    font-size: 1.2rem;   /* 1.2 * 16px = 19.2px */
+    padding: 1rem;       /* 1 * 16px = 16px */
+    background-color: #fef08a;
+    margin-bottom: 15px;
+    border-left: 5px solid #ca8a04;
+}
+
+/* 3. Jednostka względna vw */
+.kontener-vw {
+    width: 50vw;         /* 50% szerokości okna przeglądarki */
+    background-color: #bfdbfe;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #2563eb;
+}
+
+/* 4. Jednostki % oraz em */
+.rodzic-procent {
+    width: 50%;          /* 50% szerokości elementu nadrzędnego */
+    font-size: 18px;
+    background-color: #dcfce7;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 5px solid #16a34a;
+}
+
+.dziecko-em {
+    font-size: 1.5em;    /* 1.5 * 18px = 27px (względem rodzica) */
+    margin-top: 10px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+/* 5. Blok wniosków na stronie */
+.wnioski {
+    padding: 15px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 5px solid #0f172a;
+}
