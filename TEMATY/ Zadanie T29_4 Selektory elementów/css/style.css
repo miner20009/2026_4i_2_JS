@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+/* 1. Selektor typu (tagu) — działa na wszystkie <p> */
+p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* 2. Selektor klasy (.) — może być użyty wielokrotnie */
+.wazny-tekst {
+    background-color: #fef08a;
+    padding: 8px;
+    border-left: 4px solid #ca8a04;
+    font-weight: bold;
+}
+
+/* 3. Selektor identyfikatora (#) — unikalny */
+#tytul-strony {
+    color: #1e3a8a;
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 5px;
+}
+
+#akapit-specjalny {
+    color: #b91c1c;
+    font-style: italic;
+}
+
+/* 4. Selektor potomka — <p> wewnątrz sekcji, na dowolnej głębokości */
+section p {
+    border: 1px dashed #94a3b8;
+    padding: 5px;
+}
+
+/* 5. Pseudoklasa — reakcja na najechanie myszką */
+p:hover {
+    background-color: #bae6fd;
+}
+
+/* 6. Konflikt specyficzności: typ < klasa < id */
+ p { color: gray; }                 /* typ: najniższa specyficzność */
+.kolor-niebieski { color: blue; }  /* klasa: wyższa */
+#kolor-czerwony { color: red; }    /* id: najwyższa */

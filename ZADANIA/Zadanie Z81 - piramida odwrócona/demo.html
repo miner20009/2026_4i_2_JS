@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Z80F - piramida</title>
+    <script src ="funkcja.js"></script>
+</head>
+<body>
+<script>
+    let a = parseInt(prompt('Podaj liczbe a większą od 0:'))
+    let wzor = prompt('Podaj element piramidy:')
+
+    if(isNaN(a) || a<=0){
+        document.writeln('Podaj właściwą liczbe!!!')
+    } else{
+        document.writeln(rysujPiramide(a, wzor))
+    }
+
+</script>
+</body>
+</html>

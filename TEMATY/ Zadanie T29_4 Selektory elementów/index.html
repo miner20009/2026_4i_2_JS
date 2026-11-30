@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Zadanie T29_4 Selektory elementów</h1>
+    <h2>Autor: Dominik Meyer klasa 4i/2</h2>
+</header>
+<main>
+    <h1 id="tytul-strony">Witaj w świecie CSS!</h1>
+    <p>To jest zwykły akapit ostylowany selektorem tagu.</p>
+    <p class="wazny-tekst">Ten akapit ma przypisaną klasę i wyróżnia się wyglądem.</p>
+    <div class="wazny-tekst">Ten element div również ma tę samą klasę i dzieli z nim style.</div>
+    <p id="akapit-specjalny">Ten akapit ma unikalne ID i własny, niepowtarzalny styl.</p>
+    <section class="sekcja-test">
+        <p>Akapit pierwszy wewnątrz sekcji.</p>
+        <div>
+            <p>Akapit zagnieżdżony w divie wewnątrz sekcji.</p>
+        </div>
+    </section>
+    <p class="kolor-niebieski" id="kolor-czerwony">Jaki mam kolor? (test specyficzności)</p>
+    <article class="wnioski">
+        <h3>Wnioski z obserwacji</h3>
+        <p>
+            Po dodaniu > do section p Akapit zagnieżdżony w divie wewnątrz sekcji stracił ramke ,
+            pseudoklasa :hover działa także na elementy z ID i klasą,
+            tak wrócił.
+        </p>
+    </article>
+</main>
+</body>
+</html>

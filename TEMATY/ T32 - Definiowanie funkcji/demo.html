@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="funkcje.js"></script>
+</head>
+<body>
+<script>
+  let x = parseInt(prompt('Podaj x:',''))
+  let y = parseInt(prompt('Podaj y:',''))
+
+  if (isNaN(x) || isNaN(y) || isNaN(y == 0)){
+      document.writeln('Błędne dane')
+  }else {
+      document.writeln('x = ' + x + '<br>')
+      document.writeln('y = ' + x + '<br>')
+      document.writeln('Suma = ' + suma(x, y) + '<br>')
+      document.writeln('Różnica = ' + roznica(x, y) + '<br>')
+      document.writeln('Iloczyn = ' + iloczyn(x, y) + '<br>')
+      document.writeln('Iloraz = ' + iloraz(x, y) + '<br>')
+  }
+
+</script>
+</body>
+</html>
