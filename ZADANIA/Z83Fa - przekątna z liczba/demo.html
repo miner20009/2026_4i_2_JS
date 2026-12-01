@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="funkcja.js"></script>
+</head>
+<body>
+<script>
+    let a = parseInt(prompt('Podaj a:',''))
+    let n = parseInt(prompt('Podaj n:',''))
+
+    if(isNaN(n) || n<=0 || isNaN(a) || a<=0 && a>9){
+        document.writeln('Podaj właściwą liczbe!!!')
+    } else{
+        document.writeln(rysujKwadrat(n, a))
+    }
+
+
+</script>
+</body>
+</html>
