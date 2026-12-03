@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ZT29_5 Selektory atrybutów</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #cbd5e1;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        a {
+            display: inline-block;
+            padding: 6px 12px;
+            text-decoration: none;
+            border-radius: 4px;
+            border: 1px solid #cbd5e1;
+            color: #0f172a;
+        }
+
+        /* Selektor atrybutu: link do strony szkoły na żółtym tle */
+        a[href*="szkola"],
+        a[data-link="szkola"] {
+            background-color: yellow;
+            color: #000000;
+            font-weight: bold;
+            border-color: #eab308;
+        }
+
+        /* Przykładowe selektory atrybutów dla pozostałych instytucji */
+        a[href*="cke.gov.pl"] {
+            background-color: #e0f2fe;
+            border-color: #0284c7;
+        }
+
+        a[href*="oke.wroc.pl"],
+        a[href*="oke"] {
+            background-color: #dcfce7;
+            border-color: #16a34a;
+        }
+
+        .wnioski {
+            margin-top: 24px;
+            padding: 15px;
+            background-color: #f8fafc;
+            border-left: 5px solid #334155;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>ZT29_5 Selektory atrybutów</h1>
+    <h2>Autor: Dominik Meyer klasa 4i/2</h2>
+    <hr>
+</header>
+<main>
+    <p>Wybierz jeden z poniższych odnośników:</p>
+    <ul>
+        <li>
+            <a href="https://politechniczna.glogow.pl/" data-link="szkola" target="_blank">
+                Strona szkoły
+            </a>
+        </li>
+        <li>
+            <a href="https://cke.gov.pl/" target="_blank">
+                Centralna Komisja Egzaminacyjna (CKE)
+            </a>
+        </li>
+        <li>
+            <a href="https://www.oke.wroc.pl/" target="_blank">
+                Okręgowa Komisja Egzaminacyjna we Wrocławiu (OKE Wrocław)
+            </a>
+        </li>
+    </ul>
+
+    <article class="wnioski">
+        <h3>Wnioski</h3>
+        <p>
+            Żółte tło linkowi do szkoły nadał selektor a[href*="szkola"]. Selektor *= wyszukuje linki, których adres zawiera podany tekst. Dzięki temu można łatwo wyróżnić wybrane linki.
+        </p>
+    </article>
+</main>
+</body>
+</html>
