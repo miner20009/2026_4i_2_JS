@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="funkcje.js"></script>
+</head>
+<body>
+<script>
+    let A = parseInt(prompt('Podaj liczbe całkowitą większą od zera:',''))
+    if (isNaN(A) || A<=0){
+        document.writeln('Podaj prawidlowe dane:')
+    } else {
+        document.writeln('Suma liczb pd 1 do ' + A +'wynosi:' + sumaDoA(A))
+    }
+
+
+</script>
+
+</body>
+</html>

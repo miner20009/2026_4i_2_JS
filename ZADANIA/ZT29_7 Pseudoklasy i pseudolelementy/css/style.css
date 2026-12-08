@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+/* Pseudoklasy strukturalne i negacji na liście */
+.lista-testowa {
+    list-style: none;
+    padding: 0;
+    max-width: 360px;
+}
+
+.lista-testowa li {
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    background-color: #f1f5f9;
+    border-radius: 4px;
+}
+
+.lista-testowa li:nth-child(even) {
+    background-color: #e2e8f0;
+}
+
+.lista-testowa li:not(.wyrozniony):hover {
+    background-color: #dbeafe;
+    cursor: pointer;
+}
+
+.lista-testowa li.wyrozniony {
+    background-color: #fef08a;
+    font-weight: bold;
+}
+
+/* Pseudoelement ::before przed każdym elementem listy */
+.lista-testowa li::before {
+    content: "▸ ";
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Pseudoelementy ::first-letter i ::first-line na akapicie */
+.akap-testowy {
+    max-width: 600px;
+}
+
+.akap-testowy::first-letter {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+.akap-testowy::first-line {
+    text-decoration: underline;
+}
+
+/* Pseudoklasy :hover, :active, :focus */
+.btn-test {
+    padding: 8px 16px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-test:hover {
+    background-color: #1e40af;
+}
+
+.btn-test:active {
+    transform: translateY(1px);
+}
+
+.pole-test {
+    padding: 7px 10px;
+    margin-left: 10px;
+    border: 2px solid #94a3b8;
+    border-radius: 4px;
+}
+
+.pole-test:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #eff6ff;
+}
+
+/* Pseudoelement ::selection */
+::selection {
+    background-color: #fde047;
+    color: #0f172a;
+}
+
+.wnioski {
+    margin-top: 24px;
+    padding: 15px;
+    background-color: #f8fafc;
+    border-left: 5px solid #334155;
+}
