@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+header {
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #cbd5e1;
+}
+.blok-tlo {
+    width: 100%;
+    max-width: 960px;
+    min-height: 220px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 2px solid #334155;
+    border-radius: 6px;
+    background-color: #e2e8f0;
+}
+.blok-tlo h3,
+.blok-tlo p {
+    margin-top: 0;
+    background-color: rgba(255, 255, 255, 0.85);
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+.wariant-poziom-powtorzenie {
+    background-image: url("../img/grafika-300.png");
+    background-repeat: repeat-x;
+    background-position: left top;
+}
+.wariant-poziom-pojedynczy {
+    background-image: url("../img/grafika-300.png");
+    background-repeat: no-repeat;
+    background-position: right center;
+}
+.wariant-cover {
+    background-image: url("../img/grafika-300.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.wariant-contain {
+    background-image: url("../img/grafika-300.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-color: #dbeafe;
+}
+.wariant-gradient-kolor {
+    background-image:
+            linear-gradient(90deg, rgba(15, 23, 42, 0.78), rgba(30, 64, 175, 0.55)),
+            url("../img/grafika-300.png");
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, 300px 300px;
+    background-position: center, left center;
+}
+.wariant-gradient-kolor h3,
+.wariant-gradient-kolor p {
+    background-color: transparent;
+    color: #ffffff;
+}
+.wnioski {
+    margin-top: 24px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-left: 5px solid #0f172a;
+}
