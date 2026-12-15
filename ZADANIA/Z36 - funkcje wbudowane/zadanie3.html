@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let tekst = prompt("Wprowadź dowolny tekst:");
+
+    document.write("Wprowadzony tekst: " + tekst + "<br>");
+    if (isNaN(tekst)) {
+        document.write("Czy podana wartość jest liczbą? Nie<br>");
+    } else {
+        document.write("Czy podana wartość jest liczbą? Tak<br>");
+    }
+    document.write("Wynik parseInt(): " + parseInt(tekst) + "<br>");
+    document.write("Wynik parseFloat(): " + parseFloat(tekst) + "<br>");
+</script>
+</body>
+</html>

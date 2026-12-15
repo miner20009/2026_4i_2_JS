@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator zakupów</title>
+</head>
+<body>
+<header>
+    <h1>Kalkulator zakupów</h1>
+    <h2>Autor: Dominik Meyer klasa 4i/2</h2>
+    <hr>
+</header>
+<main>
+    <section>
+        <p>Wprowadź dowolny tekst, aby sprawdzić działanie funkcji JavaScript.</p>
+        <label for="tekst">Podaj tekst:</label><input type="text" id="tekst">
+    </section>
+    <hr>
+    <section>
+        <h2>Kalkulator zakupów</h2>
+        <p>Program oblicza wartość zakupów na podstawie ceny produktu i liczby kupowanych sztuk.</p>
+        <label for="cena">Podaj cenę produktu:</label><input type="text" id="cena">
+        <label for="sztuki">Podaj liczbę sztuk:</label><input type="text" id="sztuki">
+        <button onclick="obliczZakupy()">Oblicz wartość zakupów</button>
+    </section>
+    <section class="wynik"></section>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
