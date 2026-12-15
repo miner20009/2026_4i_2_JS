@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Modyfikowanie obiektu</title>
+</head>
+<body>
+
+<script>
+    let imie = prompt("Podaj imię:");
+    let nazwisko = prompt("Podaj nazwisko:");
+    let wiek = parseInt(prompt("Podaj wiek:"));
+
+    let osoba = {
+        imie: imie,
+        nazwisko: nazwisko,
+        wiek: wiek
+    };
+
+    document.write("<h2>Dane początkowe</h2>");
+    document.write("Imię: " + osoba.imie + "<br>");
+    document.write("Nazwisko: " + osoba.nazwisko + "<br>");
+    document.write("Wiek: " + osoba.wiek + "<br>");
+
+    osoba.wiek = osoba.wiek + 1;
+
+    osoba.klasa = "4TI";
+
+    document.write("<h2>Po modyfikacji</h2>");
+    document.write("Imię: " + osoba.imie + "<br>");
+    document.write("Nazwisko: " + osoba.nazwisko + "<br>");
+    document.write("Wiek: " + osoba.wiek + "<br>");
+    document.write("Klasa: " + osoba.klasa + "<br>");
+
+    delete osoba.klasa;
+
+    document.write("<h2>Po usunięciu klasy</h2>");
+    document.write("Imię: " + osoba.imie + "<br>");
+    document.write("Nazwisko: " + osoba.nazwisko + "<br>");
+    document.write("Wiek: " + osoba.wiek + "<br>");
+
+</script>
+
+</body>
+</html>
